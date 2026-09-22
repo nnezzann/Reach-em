@@ -28,6 +28,8 @@ repository: ReachRepository = MemoryRepository()
 if settings.database_url:
     import psycopg
 
+import utils.transport
+import utils.session
     database_url = settings.database_url
 
     def connect_database() -> object:
